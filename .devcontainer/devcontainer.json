@@ -1,0 +1,10 @@
+{
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {},
+    "ghcr.io/shyim/devcontainers-features/bun:0": {}
+  }
+}
